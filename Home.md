@@ -3,6 +3,10 @@
 <p align="center">Team Lead - George Harvey </p>
 <p align="center">Project Developer - Josh Ebert </p>
 
+<h1 align="center"> User Stories </h1>
+<p align="center"><a href="#">User Stories</a></p>
+
+
 <h1 align="center"> Sprint Reports </h1>
 
 <p align="center"><a href="#">Sprint 1</a></p>
