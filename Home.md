@@ -3,8 +3,8 @@
 
 <h1 align="center"> Contributors </h1>
 
-<p align="center">Team Lead - George Harvey </p>
-<p align="center">Project Developer - Josh Ebert </p>
+<p align="center">Team Lead - <a href="https://github.com/gsh1006/1-george-joshua/wiki/George's-Contributions">George Harvey</a> </p>
+<p align="center">Project Developer - <a href="https://github.com/gsh1006/1-george-joshua/wiki/Josh's-Contributions">Josh Ebert</a> </p>
 
 <h1 align="center"> User Stories </h1>
 <p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/User-Stories">User Stories</a></p>
