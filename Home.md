@@ -1,5 +1,5 @@
 <h1 align="center">Internship Management Application</h1>
-<p align="center">Estimated Completion: December 7th 2020/p>
+<p align="center">Estimated Completion Date: December 7th, 2020</p>
 
 <h1 align="center"> Contributors </h1>
 
