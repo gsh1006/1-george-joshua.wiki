@@ -4,7 +4,7 @@
 <p align="center">Project Developer - Josh Ebert </p>
 
 <h1 align="center"> User Stories </h1>
-<p align="center"><a href="#">User Stories</a></p>
+<p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/User-Stories">User Stories</a></p>
 
 
 <h1 align="center"> Sprint Reports </h1>
