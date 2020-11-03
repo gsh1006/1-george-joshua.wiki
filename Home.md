@@ -10,8 +10,8 @@
 <h1 align="center"> Sprint Reports </h1>
 
 <p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/Sprint-1">Sprint 1</a></p>
-<p align="center"><a href="#">Sprint 2</a></p>
-<p align="center"><a href="#">Sprint 3</a></p>
-<p align="center"><a href="#">Sprint 4</a></p>
-<p align="center"><a href="#">Sprint 5</a></p>
-<p align="center"><a href="#">Sprint 6</a></p>
+<p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/Sprint-2">Sprint 2</a></p>
+<p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/Sprint-3">Sprint 3</a></p>
+<p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/Sprint-4">Sprint 4</a></p>
+<p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/Sprint-5">Sprint 5</a></p>
+<p align="center"><a href="https://github.com/gsh1006/1-george-joshua/wiki/Sprint-6">Sprint 6</a></p>
